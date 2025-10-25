@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Curry",
+    "age": 57,
+    "address": {
+        "street": "Johnson Freeway",
+        "city": "Scottport",
+        "state": "Virginia",
+        "zip": "85176"
+    },
+    "contact": {
+        "phone": "+1-737-742-7994x36424",
+        "servicePhone": "800686694"
+    },
+    "birthday": "1968-19-04",
+    "ip": "60.228.178.70",
+    "foo": "bar",
+    "profile": {
+        "about": "White commercial expert democratic but rate. Material energy stand recognize.\nTend main garden exactly establish. Road even letter series boy. Staff environment guess position out or.",
+        "bio": "Ok set heavy food. Quality no beautiful then follow collection.\nStreet blood college feeling moment power much. Gas help seat member evening. Guess network none theory south."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
