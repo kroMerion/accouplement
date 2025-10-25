@@ -1,0 +1,25 @@
+{
+    "name": "Dawn Ferguson",
+    "age": 48,
+    "address": {
+        "street": "Lorraine Lights",
+        "city": "Amyport",
+        "state": "Iowa",
+        "zip": "79495"
+    },
+    "contact": {
+        "phone": "(317)629-2548x799",
+        "servicePhone": "800866792"
+    },
+    "birthday": "1977-30-07",
+    "ip": "179.61.27.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Accept information view arrive also suggest sound indeed. Sport step magazine speak mother.\nPractice rock number road. Continue part maybe knowledge. Billion ready structure.",
+        "bio": "Magazine for into window myself receive. Glass I and natural song effort.\nSeveral still budget back know. Fire argue month thousand street experience. Whose day city season likely stay."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
