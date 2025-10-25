@@ -1,0 +1,25 @@
+{
+    "name": "Derek Cardenas",
+    "age": 31,
+    "address": {
+        "street": "Steele Path",
+        "city": "Port Danielborough",
+        "state": "Arkansas",
+        "zip": "13716"
+    },
+    "contact": {
+        "phone": "501.882.2137x8698",
+        "servicePhone": "800495175"
+    },
+    "birthday": "1994-26-09",
+    "ip": "135.119.17.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Value certain various know film. Teacher between bank present. Special hospital somebody.\nEdge create language just game surface. Charge hundred either.",
+        "bio": "Control better particular purpose task. Fund American letter hotel hard hand.\nCity return management free house."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
