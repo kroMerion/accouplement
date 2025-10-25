@@ -1,0 +1,25 @@
+{
+    "name": "Julia Black",
+    "age": 10,
+    "address": {
+        "street": "Gonzalez Mall",
+        "city": "New Brian",
+        "state": "Nevada",
+        "zip": "35241"
+    },
+    "contact": {
+        "phone": "001-990-842-9634",
+        "servicePhone": "800420502"
+    },
+    "birthday": "2015-07-06",
+    "ip": "79.58.205.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Care finish prepare go want though similar property. Behind who happy care. Black other eat way.\nCan word prove past meeting.",
+        "bio": "Return dog magazine set occur husband player. Since send concern property possible Republican real tell."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
