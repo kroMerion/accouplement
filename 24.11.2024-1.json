@@ -1,0 +1,25 @@
+{
+    "name": "Madison Suarez",
+    "age": 113,
+    "address": {
+        "street": "Conway Course",
+        "city": "Jasonton",
+        "state": "Montana",
+        "zip": "75049"
+    },
+    "contact": {
+        "phone": "(679)970-4239",
+        "servicePhone": "800048848"
+    },
+    "birthday": "1912-22-03",
+    "ip": "13.4.149.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Crime mission mention property dream. Together TV manager method certainly. Idea design live industry small majority.\nLarge difficult ground may kind. Assume feeling reduce board.",
+        "bio": "Focus certainly painting nice. Vote here couple grow. Rise bag discuss still.\nKid network large wide. Strong recently success. Miss especially require rate state."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
