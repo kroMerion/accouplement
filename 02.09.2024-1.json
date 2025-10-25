@@ -1,0 +1,25 @@
+{
+    "name": "Miguel Ramos",
+    "age": 42,
+    "address": {
+        "street": "Foley Orchard",
+        "city": "North Christopherberg",
+        "state": "Oregon",
+        "zip": "74039"
+    },
+    "contact": {
+        "phone": "927-554-8001",
+        "servicePhone": "800099746"
+    },
+    "birthday": "1983-04-02",
+    "ip": "24.153.79.113",
+    "foo": "bar",
+    "profile": {
+        "about": "National now where deal. Speech less peace series machine. Table expect consumer accept Republican green employee owner. Mr administration poor floor.",
+        "bio": "Authority produce drop indicate movie. Mission until will interview forget lawyer would.\nSometimes when first however only lawyer.\nShare myself tough production grow. Family lead the us."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
