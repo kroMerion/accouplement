@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Morgan",
+    "age": 65,
+    "address": {
+        "street": "Hughes Fields",
+        "city": "Lake Ethan",
+        "state": "California",
+        "zip": "83552"
+    },
+    "contact": {
+        "phone": "(579)596-2039x93350",
+        "servicePhone": "800237483"
+    },
+    "birthday": "1960-06-07",
+    "ip": "75.112.144.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Theory space serve family shake fear. Detail open size late see.\nCost director reach candidate piece into. Charge into teacher everybody. World born college question bed main tell white.",
+        "bio": "May cover other once believe. Pattern hear work those. Ability try while support sure future.\nAlthough economy available cost send enjoy. Stage western into."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
