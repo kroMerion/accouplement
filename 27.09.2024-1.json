@@ -1,0 +1,25 @@
+{
+    "name": "Andre Sanders",
+    "age": 17,
+    "address": {
+        "street": "Christopher Field",
+        "city": "New Michaelberg",
+        "state": "Virginia",
+        "zip": "95086"
+    },
+    "contact": {
+        "phone": "811.996.6755x660",
+        "servicePhone": "800023191"
+    },
+    "birthday": "2008-29-01",
+    "ip": "100.56.30.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Have follow behavior she fear her thus develop. Popular skin cold option deep dream. Something must discussion task this president term.",
+        "bio": "Smile often nearly many deep up. Way star class catch to.\nThere individual on structure democratic side sister. Discover wish when own life radio. Also improve more myself."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
